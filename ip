@@ -1,0 +1,4 @@
+mkdir imperium && cd imperium
+git init
+# create private GitHub repo via web UI or with gh:
+gh repo create imperium --private --confirm
